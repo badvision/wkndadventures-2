@@ -1,0 +1,342 @@
+{
+  "url": "https://wknd-adventures.com/field-notes",
+  "title": "Field Notes — WKND Adventures",
+  "timestamp": "2026-11-02T18:07:55.834Z",
+  "duration": "7.1s",
+  "cleanup": {
+    "elementsRemoved": 0,
+    "types": [],
+    "cookieConsentDismissed": false,
+    "lateConsentOverlaysRemoved": 0
+  },
+  "skeleton": {
+    "signature": "sB(s(s(s,sB),s),sB(s,s),2x1B,sB,s(s,3x1),sB(s,s,s))",
+    "nodeMap": {
+      "r": "body",
+      "rc1": "#main-content > section.hero-section.hero-section--full",
+      "rc1c1": "#main-content > section.hero-section.hero-section--full > div.hero-bg",
+      "rc1c1c1": "#main-content > section.hero-section.hero-section--full > div.hero-bg > img",
+      "rc1c1c2": "#main-content > section.hero-section.hero-section--full > div.hero-bg > div.overlay",
+      "rc1c2": "#main-content > section.hero-section.hero-section--full > div.container.hero-content",
+      "rc2": "#main-content > section.section.inverse-section:nth-of-type(2)",
+      "rc2c1": "#main-content > section.section.inverse-section:nth-of-type(2) > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+      "rc2c2": "#main-content > section.section.inverse-section:nth-of-type(2) > div.container.utility-text-align-center > p.paragraph-lg",
+      "rc3": "#main-content > section.section.secondary-section",
+      "rc4": "#main-content > section.section.inverse-section:nth-of-type(4)",
+      "rc5": "#main-content > section.section:nth-of-type(5)",
+      "rc5c1": "#main-content > section.section:nth-of-type(5) > div.container > div.section-heading",
+      "rc5c2": "#main-content > section.section:nth-of-type(5) > div.container > div.grid-layout.desktop-3-column.grid-gap-lg",
+      "rc6": "#main-content > section.section.inverse-section:nth-of-type(6)",
+      "rc6c1": "#main-content > section.section.inverse-section:nth-of-type(6) > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+      "rc6c2": "#main-content > section.section.inverse-section:nth-of-type(6) > div.container.utility-text-align-center > p.paragraph-lg.utility-margin-bottom-xl",
+      "rc6c3": "#main-content > section.section.inverse-section:nth-of-type(6) > div.container.utility-text-align-center > div.button-group.button-group--centered"
+    },
+    "sections": [
+      {
+        "id": "rc1",
+        "selector": "#main-content > section.hero-section.hero-section--full",
+        "layout": null,
+        "hasBg": false,
+        "hint": "default-content",
+        "background": "#ffffff",
+        "backgroundImage": null,
+        "colored": false,
+        "paintSelector": null
+      },
+      {
+        "id": "rc2",
+        "selector": "#main-content > section.section.inverse-section:nth-of-type(2)",
+        "layout": null,
+        "hasBg": true,
+        "hint": "default-content",
+        "background": "#0f1a14",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.inverse-section:nth-of-type(2)"
+      },
+      {
+        "id": "rc3",
+        "selector": "#main-content > section.section.secondary-section",
+        "layout": "2x1",
+        "hasBg": true,
+        "hint": "block",
+        "background": "#f0ece4",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.secondary-section"
+      },
+      {
+        "id": "rc4",
+        "selector": "#main-content > section.section.inverse-section:nth-of-type(4)",
+        "layout": null,
+        "hasBg": true,
+        "hint": "default-content",
+        "background": "#0f1a14",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.inverse-section:nth-of-type(4)"
+      },
+      {
+        "id": "rc5",
+        "selector": "#main-content > section.section:nth-of-type(5)",
+        "layout": null,
+        "hasBg": false,
+        "hint": "block",
+        "background": "#ffffff",
+        "backgroundImage": null,
+        "colored": false,
+        "paintSelector": null
+      },
+      {
+        "id": "rc6",
+        "selector": "#main-content > section.section.inverse-section:nth-of-type(6)",
+        "layout": null,
+        "hasBg": true,
+        "hint": "default-content",
+        "background": "#0f1a14",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.inverse-section:nth-of-type(6)"
+      }
+    ],
+    "invalidIgnore": []
+  },
+  "pageLayout": {
+    "box": {
+      "y": 75,
+      "height": 3348.890625
+    },
+    "splits": [],
+    "start": {
+      "kind": "text on photo"
+    }
+  },
+  "blocks": [
+    {
+      "id": "d90136f9ac89",
+      "type": "unknown",
+      "selector": "#main-content > section.hero-section.hero-section--full",
+      "bounds": {
+        "x": 0,
+        "y": 75,
+        "width": 1440,
+        "height": 585
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "moderate",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "image + text + heading"
+      },
+      "description": "hero-section",
+      "features": {
+        "skeleton": "{~@(~) ~(T) T}",
+        "variant": "{~@(~k) ~r(Tw) Tw}",
+        "variantClean": "{~@(~k) ~r(Tw) Tw}"
+      },
+      "screenshot": "blocks/d90136f9ac89.jpg"
+    },
+    {
+      "id": "d9fb958ea0ae",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(2)",
+      "bounds": {
+        "x": 0,
+        "y": 660,
+        "width": 1440,
+        "height": 213
+      },
+      "visualChars": {
+        "colorScheme": "dark",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading + text"
+      },
+      "description": "section",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "73a709295e4b",
+      "type": "columns",
+      "selector": "#main-content > section.section.secondary-section",
+      "bounds": {
+        "x": 0,
+        "y": 873,
+        "width": 1440,
+        "height": 658
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "moderate",
+        "imagePattern": "noimg",
+        "hasGrid": true,
+        "structure": "image + text + heading + link"
+      },
+      "description": "section",
+      "features": {
+        "skeleton": "[T|(~(T) T)]",
+        "variant": "[T|(~r(Tw) Tgnw)]",
+        "variantClean": "[T|(~r(Tw) Tw)]"
+      },
+      "screenshot": "blocks/73a709295e4b.jpg"
+    },
+    {
+      "id": "fb158cb47e12",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(4)",
+      "bounds": {
+        "x": 0,
+        "y": 1531,
+        "width": 1440,
+        "height": 923
+      },
+      "visualChars": {
+        "colorScheme": "dark",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading + text"
+      },
+      "description": "section",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "58896b91f945",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(5) > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 2518,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "2c699675bbf8",
+      "type": "cards",
+      "selector": "#main-content > section:nth-child(5) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+      "bounds": {
+        "x": 144,
+        "y": 2594,
+        "width": 1152,
+        "height": 458
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "moderate",
+        "imagePattern": "noimg",
+        "hasGrid": true,
+        "structure": "link + image + heading + text"
+      },
+      "description": "grid-layout",
+      "features": {
+        "skeleton": "[~(T ~(T) T)]",
+        "variant": "[~n(T ~r(Tw) Tgn)]",
+        "variantClean": "[~n(T ~r(Tw) Tw)]",
+        "set": true
+      },
+      "screenshot": "blocks/2c699675bbf8.jpg"
+    },
+    {
+      "id": "a5b6396b8640",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(6) > div > h2",
+      "bounds": {
+        "x": 144,
+        "y": 3180,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "h2-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "55e6774d338d",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(6) > div > p",
+      "bounds": {
+        "x": 144,
+        "y": 3236,
+        "width": 1152,
+        "height": 58
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "text"
+      },
+      "description": "paragraph-lg",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "fd00e1976c6f",
+      "type": "unknown",
+      "selector": "#main-content > section:nth-child(6) > div > div",
+      "bounds": {
+        "x": 144,
+        "y": 3318,
+        "width": 1152,
+        "height": 42
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "link"
+      },
+      "description": "button-group",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": "blocks/fd00e1976c6f.jpg"
+    }
+  ]
+}

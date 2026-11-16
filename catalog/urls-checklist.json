@@ -1,0 +1,180 @@
+{
+  "analysis-urls-checklist": {
+    "captured": "2026-11-02T18:07:34.791Z",
+    "totalPages": 21,
+    "statusBreakdown": {
+      "marked": 0,
+      "analyzed": 21
+    },
+    "pages": {
+      "https://wknd-adventures.com/": {
+        "url": "https://wknd-adventures.com/",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:44.181Z",
+        "slug": "wknd-adventures_com--e005fdf9",
+        "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+        "blockCount": 24
+      },
+      "https://wknd-adventures.com/about": {
+        "url": "https://wknd-adventures.com/about",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:44.758Z",
+        "slug": "wknd-adventures_com_about--7f4656d8",
+        "title": "About — WKND Adventures",
+        "blockCount": 24
+      },
+      "https://wknd-adventures.com/adventures": {
+        "url": "https://wknd-adventures.com/adventures",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:47.271Z",
+        "slug": "wknd-adventures_com_adventures--6966c675",
+        "title": "Adventures — WKND Adventures",
+        "blockCount": 17
+      },
+      "https://wknd-adventures.com/basecamp": {
+        "url": "https://wknd-adventures.com/basecamp",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:46.809Z",
+        "slug": "wknd-adventures_com_basecamp--609a2c1c",
+        "title": "Basecamp — WKND Adventures",
+        "blockCount": 9
+      },
+      "https://wknd-adventures.com/community": {
+        "url": "https://wknd-adventures.com/community",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:49.409Z",
+        "slug": "wknd-adventures_com_community--59ec285c",
+        "title": "Community — WKND Adventures",
+        "blockCount": 17
+      },
+      "https://wknd-adventures.com/destinations": {
+        "url": "https://wknd-adventures.com/destinations",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:53.726Z",
+        "slug": "wknd-adventures_com_destinations--b0fa3352",
+        "title": "Destinations — WKND Adventures",
+        "blockCount": 19
+      },
+      "https://wknd-adventures.com/expeditions": {
+        "url": "https://wknd-adventures.com/expeditions",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:55.716Z",
+        "slug": "wknd-adventures_com_expeditions--e17eacb5",
+        "title": "Expeditions — WKND Adventures",
+        "blockCount": 33
+      },
+      "https://wknd-adventures.com/faq": {
+        "url": "https://wknd-adventures.com/faq",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:56.143Z",
+        "slug": "wknd-adventures_com_faq--3d2c159f",
+        "title": "FAQ — WKND Adventures",
+        "blockCount": 19
+      },
+      "https://wknd-adventures.com/field-notes": {
+        "url": "https://wknd-adventures.com/field-notes",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:55.861Z",
+        "slug": "wknd-adventures_com_field-notes--4d273b7b",
+        "title": "Field Notes — WKND Adventures",
+        "blockCount": 9
+      },
+      "https://wknd-adventures.com/gear": {
+        "url": "https://wknd-adventures.com/gear",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:07:59.647Z",
+        "slug": "wknd-adventures_com_gear--26f5b98f",
+        "title": "Gear — WKND Adventures",
+        "blockCount": 26
+      },
+      "https://wknd-adventures.com/sustainability": {
+        "url": "https://wknd-adventures.com/sustainability",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:03.336Z",
+        "slug": "wknd-adventures_com_sustainability--58d4091a",
+        "title": "Sustainability — WKND Adventures",
+        "blockCount": 16
+      },
+      "https://wknd-adventures.com/blog/alpine-cycling": {
+        "url": "https://wknd-adventures.com/blog/alpine-cycling",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:05.485Z",
+        "slug": "wknd-adventures_com_blog_alpine-cycling--833acce5",
+        "title": "Six Days Through the High Alps — WKND Adventures",
+        "blockCount": 36
+      },
+      "https://wknd-adventures.com/blog/desert-survival-guide": {
+        "url": "https://wknd-adventures.com/blog/desert-survival-guide",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:05.807Z",
+        "slug": "wknd-adventures_com_blog_desert-survival-guide--575565cf",
+        "title": "48 Hours in the Sonoran: A Field Guide — WKND Adventures",
+        "blockCount": 42
+      },
+      "https://wknd-adventures.com/blog/kayaking-norway": {
+        "url": "https://wknd-adventures.com/blog/kayaking-norway",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:06.396Z",
+        "slug": "wknd-adventures_com_blog_kayaking-norway--7e5b2553",
+        "title": "Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures",
+        "blockCount": 36
+      },
+      "https://wknd-adventures.com/blog/mountain-photography": {
+        "url": "https://wknd-adventures.com/blog/mountain-photography",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:09.260Z",
+        "slug": "wknd-adventures_com_blog_mountain-photography--c6c4328a",
+        "title": "The Camera on Your Back — WKND Adventures",
+        "blockCount": 35
+      },
+      "https://wknd-adventures.com/blog/patagonia-trek": {
+        "url": "https://wknd-adventures.com/blog/patagonia-trek",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:13.380Z",
+        "slug": "wknd-adventures_com_blog_patagonia-trek--7bff27bf",
+        "title": "W Circuit: 9 Days, 115 km — WKND Adventures",
+        "blockCount": 40
+      },
+      "https://wknd-adventures.com/blog/surfing-costa-rica": {
+        "url": "https://wknd-adventures.com/blog/surfing-costa-rica",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:15.583Z",
+        "slug": "wknd-adventures_com_blog_surfing-costa-rica--c6f47bce",
+        "title": "Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures",
+        "blockCount": 37
+      },
+      "https://wknd-adventures.com/blog/ultralight-backpacking": {
+        "url": "https://wknd-adventures.com/blog/ultralight-backpacking",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:15.948Z",
+        "slug": "wknd-adventures_com_blog_ultralight-backpacking--6f520ff3",
+        "title": "Sub-10 lb: What to Cut, What to Keep — WKND Adventures",
+        "blockCount": 41
+      },
+      "https://wknd-adventures.com/blog/wild-swimming-guide": {
+        "url": "https://wknd-adventures.com/blog/wild-swimming-guide",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:16.394Z",
+        "slug": "wknd-adventures_com_blog_wild-swimming-guide--93327acd",
+        "title": "Reading a River: The Wild Swimming Guide — WKND Adventures",
+        "blockCount": 36
+      },
+      "https://wknd-adventures.com/blog/winter-mountaineering": {
+        "url": "https://wknd-adventures.com/blog/winter-mountaineering",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:19.687Z",
+        "slug": "wknd-adventures_com_blog_winter-mountaineering--e68293cc",
+        "title": "Why Cold Routes Demand Warm Minds — WKND Adventures",
+        "blockCount": 47
+      },
+      "https://wknd-adventures.com/blog/yosemite-rock-climbing": {
+        "url": "https://wknd-adventures.com/blog/yosemite-rock-climbing",
+        "status": "analyzed",
+        "analyzedAt": "2026-11-02T18:08:23.055Z",
+        "slug": "wknd-adventures_com_blog_yosemite-rock-climbing--772a6ab9",
+        "title": "First Light on the Valley — WKND Adventures",
+        "blockCount": 41
+      }
+    }
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "url": "https://wknd-adventures.com/faq",
+  "title": "FAQ — WKND Adventures",
+  "timestamp": "2026-11-02T18:07:56.115Z",
+  "duration": "7.8s",
+  "cleanup": {
+    "elementsRemoved": 0,
+    "types": [],
+    "cookieConsentDismissed": false,
+    "lateConsentOverlaysRemoved": 0
+  },
+  "skeleton": {
+    "signature": "sB(s(s(s,sB),s(s,2x1)),sB(s,s),s(s,s(s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s))),sB(s,s(s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s))),s(s,s(s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s))),sB(s,s(s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s))),s(s,s(s(2x1,s),s(2x1,s),s(2x1,s),s(2x1,s))),sB(s,3x1),sB(s,s,2x1))",
+    "nodeMap": {
+      "r": "body",
+      "rc1": "#main-content > section.hero-section.hero-section--full",
+      "rc1c1": "#main-content > section.hero-section.hero-section--full > div.hero-bg",
+      "rc1c1c1": "#main-content > section.hero-section.hero-section--full > div.hero-bg > img",
+      "rc1c1c2": "#main-content > section.hero-section.hero-section--full > div.hero-bg > div.overlay",
+      "rc1c2": "#main-content > section.hero-section.hero-section--full > div.container.hero-content",
+      "rc1c2c1": "#main-content > section.hero-section.hero-section--full > div.container.hero-content > div.hero-content-inner > h1.h1-heading.utility-margin-bottom-lg",
+      "rc1c2c2": "#main-content > section.hero-section.hero-section--full > div.container.hero-content > div.hero-content-inner > div.button-group",
+      "rc2": "#main-content > section.section.accent-section",
+      "rc2c1": "#main-content > section.section.accent-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+      "rc2c2": "#main-content > section.section.accent-section > div.container.utility-text-align-center > p.paragraph-lg",
+      "rc3": "#planning",
+      "rc3c1": "#planning > div.container > div.section-heading",
+      "rc3c2": "#planning > div.container > div.faq-list",
+      "rc3c2c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(1)",
+      "rc3c2c1c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(1) > button.faq-question",
+      "rc3c2c1c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(1) > div.faq-answer",
+      "rc3c2c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(2)",
+      "rc3c2c2c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(2) > button.faq-question",
+      "rc3c2c2c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(2) > div.faq-answer",
+      "rc3c2c3": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(3)",
+      "rc3c2c3c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(3) > button.faq-question",
+      "rc3c2c3c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(3) > div.faq-answer",
+      "rc3c2c4": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(4)",
+      "rc3c2c4c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(4) > button.faq-question",
+      "rc3c2c4c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(4) > div.faq-answer",
+      "rc3c2c5": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(5)",
+      "rc3c2c5c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(5) > button.faq-question",
+      "rc3c2c5c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(5) > div.faq-answer",
+      "rc3c2c6": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(6)",
+      "rc3c2c6c1": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(6) > button.faq-question",
+      "rc3c2c6c2": "#planning > div.container > div.faq-list > div.faq-item:nth-of-type(6) > div.faq-answer",
+      "rc4": "#stories",
+      "rc4c1": "#stories > div.container > div.section-heading",
+      "rc4c2": "#stories > div.container > div.faq-list",
+      "rc4c2c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(1)",
+      "rc4c2c1c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(1) > button.faq-question",
+      "rc4c2c1c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(1) > div.faq-answer",
+      "rc4c2c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(2)",
+      "rc4c2c2c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(2) > button.faq-question",
+      "rc4c2c2c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(2) > div.faq-answer",
+      "rc4c2c3": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(3)",
+      "rc4c2c3c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(3) > button.faq-question",
+      "rc4c2c3c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(3) > div.faq-answer",
+      "rc4c2c4": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(4)",
+      "rc4c2c4c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(4) > button.faq-question",
+      "rc4c2c4c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(4) > div.faq-answer",
+      "rc4c2c5": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(5)",
+      "rc4c2c5c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(5) > button.faq-question",
+      "rc4c2c5c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(5) > div.faq-answer",
+      "rc4c2c6": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(6)",
+      "rc4c2c6c1": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(6) > button.faq-question",
+      "rc4c2c6c2": "#stories > div.container > div.faq-list > div.faq-item:nth-of-type(6) > div.faq-answer",
+      "rc5": "#main-content > section.section:nth-of-type(5)",
+      "rc5c1": "#main-content > section.section:nth-of-type(5) > div.container > div.section-heading",
+      "rc5c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list",
+      "rc5c2c1": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(1)",
+      "rc5c2c1c1": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(1) > button.faq-question",
+      "rc5c2c1c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(1) > div.faq-answer",
+      "rc5c2c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(2)",
+      "rc5c2c2c1": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(2) > button.faq-question",
+      "rc5c2c2c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(2) > div.faq-answer",
+      "rc5c2c3": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(3)",
+      "rc5c2c3c1": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(3) > button.faq-question",
+      "rc5c2c3c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(3) > div.faq-answer",
+      "rc5c2c4": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(4)",
+      "rc5c2c4c1": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(4) > button.faq-question",
+      "rc5c2c4c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(4) > div.faq-answer",
+      "rc5c2c5": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(5)",
+      "rc5c2c5c1": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(5) > button.faq-question",
+      "rc5c2c5c2": "#main-content > section.section:nth-of-type(5) > div.container > div.faq-list > div.faq-item:nth-of-type(5) > div.faq-answer",
+      "rc6": "#main-content > section.section.secondary-section:nth-of-type(6)",
+      "rc6c1": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.section-heading",
+      "rc6c2": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list",
+      "rc6c2c1": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(1)",
+      "rc6c2c1c1": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(1) > button.faq-question",
+      "rc6c2c1c2": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(1) > div.faq-answer",
+      "rc6c2c2": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(2)",
+      "rc6c2c2c1": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(2) > button.faq-question",
+      "rc6c2c2c2": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(2) > div.faq-answer",
+      "rc6c2c3": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(3)",
+      "rc6c2c3c1": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(3) > button.faq-question",
+      "rc6c2c3c2": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(3) > div.faq-answer",
+      "rc6c2c4": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(4)",
+      "rc6c2c4c1": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(4) > button.faq-question",
+      "rc6c2c4c2": "#main-content > section.section.secondary-section:nth-of-type(6) > div.container > div.faq-list > div.faq-item:nth-of-type(4) > div.faq-answer",
+      "rc7": "#main-content > section.section:nth-of-type(7)",
+      "rc7c1": "#main-content > section.section:nth-of-type(7) > div.container > div.section-heading",
+      "rc7c2": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list",
+      "rc7c2c1": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(1)",
+      "rc7c2c1c1": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(1) > button.faq-question",
+      "rc7c2c1c2": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(1) > div.faq-answer",
+      "rc7c2c2": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(2)",
+      "rc7c2c2c1": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(2) > button.faq-question",
+      "rc7c2c2c2": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(2) > div.faq-answer",
+      "rc7c2c3": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(3)",
+      "rc7c2c3c1": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(3) > button.faq-question",
+      "rc7c2c3c2": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(3) > div.faq-answer",
+      "rc7c2c4": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(4)",
+      "rc7c2c4c1": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(4) > button.faq-question",
+      "rc7c2c4c2": "#main-content > section.section:nth-of-type(7) > div.container > div.faq-list > div.faq-item:nth-of-type(4) > div.faq-answer",
+      "rc8": "#main-content > section.section.secondary-section:nth-of-type(8)",
+      "rc8c1": "#main-content > section.section.secondary-section:nth-of-type(8) > div.container > div.section-heading",
+      "rc8c2": "#main-content > section.section.secondary-section:nth-of-type(8) > div.container > div.grid-layout.desktop-3-column.grid-gap-lg",
+      "rc9": "#main-content > section.section.inverse-section",
+      "rc9c1": "#main-content > section.section.inverse-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+      "rc9c2": "#main-content > section.section.inverse-section > div.container.utility-text-align-center > p.paragraph-lg.utility-margin-bottom-xl",
+      "rc9c3": "#main-content > section.section.inverse-section > div.container.utility-text-align-center > div.button-group.button-group--centered"
+    },
+    "sections": [
+      {
+        "id": "rc1",
+        "selector": "#main-content > section.hero-section.hero-section--full",
+        "layout": null,
+        "hasBg": false,
+        "hint": "block",
+        "background": "#ffffff",
+        "backgroundImage": null,
+        "colored": false,
+        "paintSelector": null
+      },
+      {
+        "id": "rc2",
+        "selector": "#main-content > section.section.accent-section",
+        "layout": null,
+        "hasBg": true,
+        "hint": "default-content",
+        "background": "#e8651a",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.accent-section"
+      },
+      {
+        "id": "rc3",
+        "selector": "#planning",
+        "layout": null,
+        "hasBg": false,
+        "hint": "block",
+        "background": "#ffffff",
+        "backgroundImage": null,
+        "colored": false,
+        "paintSelector": null
+      },
+      {
+        "id": "rc4",
+        "selector": "#stories",
+        "layout": null,
+        "hasBg": true,
+        "hint": "block",
+        "background": "#f0ece4",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#stories"
+      },
+      {
+        "id": "rc5",
+        "selector": "#main-content > section.section:nth-of-type(5)",
+        "layout": null,
+        "hasBg": false,
+        "hint": "block",
+        "background": "#ffffff",
+        "backgroundImage": null,
+        "colored": false,
+        "paintSelector": null
+      },
+      {
+        "id": "rc6",
+        "selector": "#main-content > section.section.secondary-section:nth-of-type(6)",
+        "layout": null,
+        "hasBg": true,
+        "hint": "block",
+        "background": "#f0ece4",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.secondary-section:nth-of-type(6)"
+      },
+      {
+        "id": "rc7",
+        "selector": "#main-content > section.section:nth-of-type(7)",
+        "layout": null,
+        "hasBg": false,
+        "hint": "block",
+        "background": "#ffffff",
+        "backgroundImage": null,
+        "colored": false,
+        "paintSelector": null
+      },
+      {
+        "id": "rc8",
+        "selector": "#main-content > section.section.secondary-section:nth-of-type(8)",
+        "layout": null,
+        "hasBg": true,
+        "hint": "block",
+        "background": "#f0ece4",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.secondary-section:nth-of-type(8)"
+      },
+      {
+        "id": "rc9",
+        "selector": "#main-content > section.section.inverse-section",
+        "layout": null,
+        "hasBg": true,
+        "hint": "block",
+        "background": "#0f1a14",
+        "backgroundImage": null,
+        "colored": true,
+        "paintSelector": "#main-content > section.section.inverse-section"
+      }
+    ],
+    "invalidIgnore": []
+  },
+  "pageLayout": {
+    "box": {
+      "y": 75,
+      "height": 4498.734375
+    },
+    "splits": [],
+    "start": {
+      "kind": "text on photo"
+    }
+  },
+  "blocks": [
+    {
+      "id": "53a8d188e790",
+      "type": "unknown",
+      "selector": "#main-content > section.hero-section.hero-section--full > div.hero-bg",
+      "bounds": {
+        "x": 0,
+        "y": 75,
+        "width": 1440,
+        "height": 585
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "large",
+        "hasGrid": false,
+        "structure": "image"
+      },
+      "description": "hero-bg",
+      "features": {
+        "skeleton": "~@(~)",
+        "variant": "~@(~k)",
+        "variantClean": "~@(~k)"
+      },
+      "screenshot": "blocks/53a8d188e790.jpg"
+    },
+    {
+      "id": "f96235a9e1d9",
+      "type": "default-content",
+      "selector": "#main-content > section.hero-section.hero-section--full > div.container.hero-content > div > h1",
+      "bounds": {
+        "x": 144,
+        "y": 281,
+        "width": 832,
+        "height": 62
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "h1-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tw"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "16b7cbd8328b",
+      "type": "default-content",
+      "selector": "#main-content > section.hero-section.hero-section--full > div.container.hero-content > div > p.paragraph-xl.hero-lead",
+      "bounds": {
+        "x": 144,
+        "y": 367,
+        "width": 608,
+        "height": 64
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "text"
+      },
+      "description": "paragraph-xl",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tw"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "de1ef894d77f",
+      "type": "default-content",
+      "selector": "#main-content > section.section.accent-section",
+      "bounds": {
+        "x": 0,
+        "y": 660,
+        "width": 1440,
+        "height": 213
+      },
+      "visualChars": {
+        "colorScheme": "dark",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading + text"
+      },
+      "description": "section",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "a82ed2396f52",
+      "type": "default-content",
+      "selector": "#planning > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 937,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "b8878d7a0f2e",
+      "type": "unknown",
+      "selector": "#planning > div > div.faq-list",
+      "bounds": {
+        "x": 144,
+        "y": 1013,
+        "width": 1152,
+        "height": 396
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "button"
+      },
+      "description": "faq-list",
+      "features": {
+        "skeleton": "button",
+        "variant": "button",
+        "variantClean": "button"
+      },
+      "screenshot": "blocks/b8878d7a0f2e.jpg"
+    },
+    {
+      "id": "94145d2c3170",
+      "type": "default-content",
+      "selector": "#stories > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 1549,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "705168c38973",
+      "type": "unknown",
+      "selector": "#stories > div > div.faq-list",
+      "bounds": {
+        "x": 144,
+        "y": 1625,
+        "width": 1152,
+        "height": 396
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "button"
+      },
+      "description": "faq-list",
+      "features": {
+        "skeleton": "button",
+        "variant": "button",
+        "variantClean": "button"
+      },
+      "screenshot": "blocks/705168c38973.jpg"
+    },
+    {
+      "id": "58896b91f945",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(5) > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 2161,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "7f81bec62a42",
+      "type": "unknown",
+      "selector": "#main-content > section:nth-child(5) > div > div.faq-list",
+      "bounds": {
+        "x": 144,
+        "y": 2237,
+        "width": 1152,
+        "height": 328
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "button"
+      },
+      "description": "faq-list",
+      "features": {
+        "skeleton": "button",
+        "variant": "button",
+        "variantClean": "button"
+      },
+      "screenshot": "blocks/7f81bec62a42.jpg"
+    },
+    {
+      "id": "fa8093951418",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(6) > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 2705,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "3dd1bb5bfee7",
+      "type": "unknown",
+      "selector": "#main-content > section:nth-child(6) > div > div.faq-list",
+      "bounds": {
+        "x": 144,
+        "y": 2781,
+        "width": 1152,
+        "height": 260
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "button"
+      },
+      "description": "faq-list",
+      "features": {
+        "skeleton": "button",
+        "variant": "button",
+        "variantClean": "button"
+      },
+      "screenshot": "blocks/3dd1bb5bfee7.jpg"
+    },
+    {
+      "id": "edc0cfa65180",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(7) > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 3181,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "8a0dcdb47ee0",
+      "type": "unknown",
+      "selector": "#main-content > section:nth-child(7) > div > div.faq-list",
+      "bounds": {
+        "x": 144,
+        "y": 3257,
+        "width": 1152,
+        "height": 260
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "button"
+      },
+      "description": "faq-list",
+      "features": {
+        "skeleton": "button",
+        "variant": "button",
+        "variantClean": "button"
+      },
+      "screenshot": "blocks/8a0dcdb47ee0.jpg"
+    },
+    {
+      "id": "28de3a61269a",
+      "type": "default-content",
+      "selector": "#main-content > section:nth-child(8) > div > div.section-heading",
+      "bounds": {
+        "x": 144,
+        "y": 3657,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "section-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tg",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "d4dc2c43269d",
+      "type": "cards",
+      "selector": "#main-content > section:nth-child(8) > div > div.grid-layout.desktop-3-column.grid-gap-lg",
+      "bounds": {
+        "x": 144,
+        "y": 3733,
+        "width": 1152,
+        "height": 498
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "moderate",
+        "imagePattern": "noimg",
+        "hasGrid": true,
+        "structure": "link + image + heading + text"
+      },
+      "description": "grid-layout",
+      "features": {
+        "skeleton": "[~(T ~(T) T)]",
+        "variant": "[~w(T ~r(Tw) Tgn)]",
+        "variantClean": "[~w(T ~r(Tw) Tw)]",
+        "set": true
+      },
+      "screenshot": "blocks/d4dc2c43269d.jpg"
+    },
+    {
+      "id": "63a73b47af55",
+      "type": "default-content",
+      "selector": "#main-content > section.section.inverse-section > div > h2",
+      "bounds": {
+        "x": 144,
+        "y": 4359,
+        "width": 1152,
+        "height": 44
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "heading"
+      },
+      "description": "h2-heading",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "552a074bb9ae",
+      "type": "default-content",
+      "selector": "#main-content > section.section.inverse-section > div > p",
+      "bounds": {
+        "x": 144,
+        "y": 4415,
+        "width": 1152,
+        "height": 29
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": false,
+        "structure": "text"
+      },
+      "description": "paragraph-lg",
+      "features": {
+        "skeleton": "T",
+        "variant": "Tw",
+        "variantClean": "Tk"
+      },
+      "screenshot": null
+    },
+    {
+      "id": "84244c73fd0a",
+      "type": "columns",
+      "selector": "#main-content > section.section.inverse-section > div > div",
+      "bounds": {
+        "x": 144,
+        "y": 4468,
+        "width": 1152,
+        "height": 42
+      },
+      "visualChars": {
+        "colorScheme": "light",
+        "density": "minimal",
+        "imagePattern": "noimg",
+        "hasGrid": true,
+        "structure": "link"
+      },
+      "description": "button-group",
+      "features": {
+        "skeleton": "[T]",
+        "variant": "[Tg]",
+        "variantClean": "[Tk]"
+      },
+      "screenshot": "blocks/84244c73fd0a.jpg"
+    }
+  ]
+}
